@@ -4,7 +4,6 @@ Here are my targets for calconv.
 
 Include algorithms for every single calendar. What's left:
 * Historical Chinese calendars:
-** Xia
 ** Shang
 ** Yin
 ** Lu
