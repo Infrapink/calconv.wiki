@@ -3,71 +3,67 @@ Here are my targets for calconv.
 # v 1.0
 
 Include algorithms for every single calendar. What's left:
-* Historical Chinese calendars:
-** Shang
-** Yin
-** Lu
-** Taichu
-** Santon
-** Sifen (correct)
-** Jingchu
-** Qianxiang
-** Yuan
-** Sanji
-** Jiazi Yuanli
-** Xuanshi
-** Zhengguang
-** Xinghe
-** Tianhe
-** Tianbao
-** Bingyin Yuan
-** Kaihuangli
-** Daye
-** Wuyin Yuan
-** Lin Deli
-** Dayan
-** Five Ji
-** Zhengyuan
-** Guanxiang
-** Xuanming
-** Chongxuan
-** Tianoyuan
-** Tune Yuan
-** Liao
-** Zhongzheng
-** Qin Tian
-** Ying Tianli
-** Yongchang
-** Zhengxiang
-** Qianyuan
-** Yitian
-** Chongtian
-** "Tomorrow"
-** Fengyuan
-** Guantian
-** Zhantian
-** Jiyuanli (Southern Song)
-** Tongyuan
-** Gan Dao
-** Sun Hee
-** Huiyuan
-** Tongtian
-** Kaixi
-** Chunyou
-** Huitian
-** Chengtian
-** Bentian
-** "Reconstruction of the Great Ming" (I guess this is the Mongols)
-** Shoushi
-** Wanshou
-** Daming
-** Datong
-** Shi Xianli
-** Xiantian
-** Taiping
-* ISO
-** Day-week-year calendar
-** Day-year calendar
+##  Historical Chinese calendars:
+* Zhengguang
+* Xinghe
+* Tianhe
+* Tianbao
+* Bingyin Yuan
+* Kaihuangli
+* Daye
+* Wuyin Yuan
+* Lin Deli
+* Dayan
+* Five Ji
+* Zhengyuan
+* Guanxiang
+* Xuanming
+* Chongxuan
+* Tianoyuan
+* Tune Yuan
+* Liao
+* Zhongzheng
+* Qin Tian
+* Ying Tianli
+* Yongchang
+* Zhengxiang
+* Qianyuan
+* Yitian
+* Chongtian
+* "Tomorrow"
+* Fengyuan
+* Guantian
+* Zhantian
+* Jiyuanli (Southern Song)
+* Tongyuan
+* Gan Dao
+* Sun Hee
+* Huiyuan
+* Tongtian
+* Kaixi
+* Chunyou
+* Huitian
+* Chengtian
+* Bentian
+* "Reconstruction of the Great Ming" (I guess this is the Mongols)
+* Shoushi
+* Wanshou
+* Daming
+* Datong
+* Shi Xianli
+* Xiantian
+* Taiping
+
+## ISO
+* Day-week-year calendar
+* Day-year calendar
+
+## Irv Bromberg:
+* Revised Jewish calendar
+* Symmetry454
+* Symmetry010
+
+## Others
 * Egyptian agricultural calendar (nominal calendar with leap years, on which New Year's Day always falls on the day of the heliacal rising of Sirius)
 * Saudi Arabia's homebrew solar calendar
 * Indian National Calendar
@@ -112,10 +108,6 @@ Include algorithms for every single calendar. What's left:
 * Tamil
 * Tripuri
 * Tulu
-* Irv Bromberg:
-** Revised Jewish calendar
-** Symmetry454
-** Symmetry010
 * Hanke–Henry Permanent Calendar
 * "Old" English solar calendar (https://time-meddler.co.uk/the-old-english-solar-calendar/)
 * New Celtic calendar (https://time-meddler.co.uk/the-new-celtic-calendar/)
@@ -153,14 +145,14 @@ Possibly:
 * Tabarian
 * Cherokee
 
-Ver 2.0
+# Ver 2.0
 
 Revise all algorithms; some can stand to be neater, and some of the earlier ones should be converted to use the Fortran
 
-Ver 3.0
+# Ver 3.0
 
 Change up the GUI to be neater, perhaps to just convert between two calendars at a time. Something like UnitConvert
 
-Ver 4.0
+# Ver 4.0
 
 Display holidays and observances for any given date
