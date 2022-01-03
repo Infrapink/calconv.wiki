@@ -4,8 +4,6 @@ Here are my targets for calconv.
 
 Include algorithms for every single calendar. What's left:
 ##  Historical Chinese calendars:
-* Tianhe
-* Tianbao
 * Bingyin Yuan
 * Kaihuangli
 * Daye
@@ -107,6 +105,7 @@ Include algorithms for every single calendar. What's left:
 * Tripuri
 * Tulu
 * Hanke–Henry Permanent Calendar
+* Haida
 * "Old" English solar calendar (https://time-meddler.co.uk/the-old-english-solar-calendar/)
 * New Celtic calendar (https://time-meddler.co.uk/the-new-celtic-calendar/)
 * "Old" English lunar calendar (https://time-meddler.co.uk/the-old-english-lunar-calendar/)
