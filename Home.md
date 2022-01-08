@@ -4,9 +4,6 @@ Here are my targets for calconv.
 
 Include algorithms for every single calendar. What's left:
 ##  Historical Chinese calendars:
-* Bingyin Yuan
-* Kaihuangli
-* Daye
 * Wuyin Yuan
 * Lin Deli
 * Dayan
